@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strantag"
+version = "0.1.0"
+description = "Local-first repository security hygiene scanner"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["security", "static-analysis", "secrets", "developer-tools"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.scripts]
+strantag = "strantag.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["strantag*"]
